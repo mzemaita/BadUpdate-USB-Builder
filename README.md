@@ -7,7 +7,7 @@
 Downloads the files, checks them, builds the right folder layout, copies it to the drive and verifies the copy.<br>
 One program, nothing to install.
 
-![Version](https://img.shields.io/badge/version-1.8-4B7F16)
+![Version](https://img.shields.io/badge/version-1.9-4B7F16)
 ![Platform](https://img.shields.io/badge/platform-Windows-4B7F16)
 ![License](https://img.shields.io/badge/license-MIT-4B7F16)
 

@@ -1,6 +1,11 @@
 <div align="center">
 
-# BadUpdate USB Builder
+# Xbox 360 BadUpdate USB
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="screenshots/logo-dark.png">
+  <img src="screenshots/logo-light.png" alt="Xbox 360 BadUpdate USB logo" width="460">
+</picture>
 
 **Prepares a USB drive for Xbox 360 homebrew, start to finish.**
 
@@ -20,6 +25,8 @@ One program, nothing to install.
 [Bad Update](https://github.com/grimdoomer/Xbox360BadUpdate) and [ABadAvatar](https://github.com/bibarub/Xbox360BadUpdate) let an Xbox 360 on dashboard **2.0.17559.0** run homebrew from a USB drive, without opening the console. Setting up that drive by hand means collecting files from several projects and getting every folder right.
 
 This tool does that part for you, and shows the steps for the console when it finishes.
+
+The program itself is still called **BadUpdate USB Builder** in version 2.0.
 
 ## Features
 
@@ -45,7 +52,7 @@ This tool does that part for you, and shows the steps for the console when it fi
 
 ## Getting started
 
-1. Download [`BadUpdate-USB-Builder.exe`](https://github.com/mzemaita/BadUpdate-USB-Builder/releases/latest/download/BadUpdate-USB-Builder.exe) (newest version).
+1. Download [`BadUpdate-USB-Builder.exe`](https://github.com/mzemaita/Xbox360-BadUpdate-USB/releases/latest/download/BadUpdate-USB-Builder.exe) (newest version).
 2. Double-click it and choose **Yes** when Windows asks for administrator rights.
 3. Click **Guide me** and follow the pages.
 

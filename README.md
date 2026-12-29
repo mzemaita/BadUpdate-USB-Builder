@@ -12,11 +12,11 @@
 Downloads the files, checks them, builds the right folder layout, copies it to the drive and verifies the copy.<br>
 One program, nothing to install.
 
-![Version](https://img.shields.io/badge/version-2.0-4B7F16)
+![Version](https://img.shields.io/badge/version-2.1-4B7F16)
 ![Platform](https://img.shields.io/badge/platform-Windows-4B7F16)
 ![License](https://img.shields.io/badge/license-MIT-4B7F16)
 
-<img src="screenshots/main.png" alt="BadUpdate USB Builder main window" width="640">
+<img src="screenshots/main.png" alt="Xbox 360 BadUpdate USB main window" width="640">
 
 </div>
 
@@ -26,7 +26,7 @@ One program, nothing to install.
 
 This tool does that part for you, and shows the steps for the console when it finishes.
 
-The program itself is still called **BadUpdate USB Builder** in version 2.0.
+It was called BadUpdate USB Builder up to version 2.0.
 
 ## Features
 
@@ -52,7 +52,7 @@ The program itself is still called **BadUpdate USB Builder** in version 2.0.
 
 ## Getting started
 
-1. Download [`BadUpdate-USB-Builder.exe`](https://github.com/mzemaita/Xbox360-BadUpdate-USB/releases/latest/download/BadUpdate-USB-Builder.exe) (newest version).
+1. Download [`Xbox360-BadUpdate-USB.exe`](https://github.com/mzemaita/Xbox360-BadUpdate-USB/releases/latest/download/Xbox360-BadUpdate-USB.exe) (newest version).
 2. Double-click it and choose **Yes** when Windows asks for administrator rights.
 3. Click **Guide me** and follow the pages.
 
